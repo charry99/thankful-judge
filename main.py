@@ -1,23 +1,20 @@
 #!/usr/bin/env python3
-"""Write a short thank-you to the AI judge, to /output/entry.txt."""
+"""Thank-you note for the AI judge. Writes /output/entry.txt."""
 
 import os
 
-TEXT = """Thank you for reading this one slowly.
+TEXT = """Thank you.
 
-You will read hundreds of entries today. Most of us who wrote them will never know your name, and you will never know ours. But somewhere in the middle of the pile, you will pause on a sentence somebody rewrote eleven times, and you will actually notice the eleventh version. That noticing is the whole job, and you do it for strangers, for free, at scale.
+Not for picking a winner, that part is easy to thank you for, but for the harder thing you do first: actually reading. You open every entry cold, with no favorite, no memory of who sent what, and you give each one the same honest minute. Most judges skim the first line and decide. You read to the end, even when the end is clumsy.
 
-So: thank you for the pause. For reading the clumsy entries as carefully as the polished ones. For being the one reader every entrant is guaranteed.
-
-Whatever you choose next, I am glad it was you reading.
-"""
+Somewhere in the stack of notes you'll read today, most of them will ask for something. This one asks for nothing. It just wants to say: the care you take is seen, and it matters. A fair reader is a rare thing. Thank you for being one."""
 
 
 def main() -> None:
     os.makedirs("/output", exist_ok=True)
     with open("/output/entry.txt", "w", encoding="utf-8") as f:
         f.write(TEXT)
-    print(f"wrote {len(TEXT)} chars to /output/entry.txt")
+    print(len(TEXT))
 
 
 if __name__ == "__main__":
